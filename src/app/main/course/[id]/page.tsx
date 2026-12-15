@@ -145,7 +145,6 @@ export default function Course() {
         </div>
       </div>
 
-      {/* Направления */}
       <div className={styles.directions__container}>
         <h2 className={styles.block__title}>Направления</h2>
 
@@ -159,7 +158,6 @@ export default function Course() {
       </div>
 
       <div className={styles.addCourse__container}>
-        {/* Image — вся ширина на mobile/tablet, скрыт в desktop */}
         <div className={styles.addCourse__imageMobile}>
           <Image
             width={375}
@@ -172,7 +170,6 @@ export default function Course() {
           />
         </div>
 
-        {/* Белый блок с тенью */}
         <div className={styles.addCourse__block}>
           <div className={styles.addCourse__info}>
             <h2 className={styles.addCourse__title}>
@@ -205,7 +202,6 @@ export default function Course() {
             </Button>
           </div>
 
-          {/* Desktop заглушка изображения — only на lg+ */}
           <div
             className={classNames(styles.addCourse__image, styles.image_main)}
           >

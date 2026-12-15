@@ -2,7 +2,7 @@ export type CourseType = {
   _id: string;
   nameRU: string;
   nameEN: string;
-  order: number; // | null
+  order: number;
   description: string;
   directions: string[];
   fitting: string[];
@@ -13,8 +13,6 @@ export type CourseType = {
     to: number;
   };
   workouts: string[];
-  /*courseCompleted: boolean;
-  workoutsProgress: WorkoutProgressType[];*/
 };
 
 export type CourseProgressType = {
@@ -39,7 +37,6 @@ export type WorkoutType = {
   name: string;
   video: string;
   exercises: Exercise[];
-  /*progress: WorkoutProgressType;*/
 };
 
 export type Exercise = {

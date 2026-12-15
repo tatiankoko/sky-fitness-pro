@@ -90,7 +90,6 @@ const courseSlice = createSlice({
       );
     },
     invalidateMyCourses: (state) => {
-      // todo check
       state.myCoursesRequested = false;
       state.fetchMyCoursesIsLoading = false;
     },
@@ -123,7 +122,6 @@ export const {
   startMyCoursesFetch,
   setMyCoursesResponse,
   setMyCoursesFetchError,
-  /*setMyCourses,*/
   addMyCourse,
   removeMyCourse,
   invalidateMyCourses,

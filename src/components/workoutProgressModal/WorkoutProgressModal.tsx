@@ -114,7 +114,7 @@ export default function WorkoutProgressModal({
 
               <input
                 type="text"
-                inputMode="numeric" // Открывает цифровую клавиатуру на смартфонах
+                inputMode="numeric"
                 pattern="[0-9]*"
                 name="quantity"
                 min={0}

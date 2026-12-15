@@ -130,7 +130,7 @@
 .addCourse__container {
     position: relative;
     margin-top: 104px;
-    margin-bottom: 48px /* 3rem = 48px */;
+    margin-bottom: 48px;
     width: 100%;
 }
 
@@ -139,7 +139,7 @@
     position: relative;
     z-index: 10;
     overflow: visible;
-    margin-top: 0 /* -12rem = -192px */;
+    margin-top: 0;
     margin-inline: auto;
     border-radius: 30px;
     padding: 40px;
@@ -173,19 +173,15 @@
 }
 
 .addCourse__item:not(:last-child) {
-    padding-bottom: 4px /* 0.25rem */;
+    padding-bottom: 4px;
 }
 
 .addCourse__image {
     display: block;
     position: absolute;
     z-index: 20;
-    /*right: 50px;
-    top: -50px;*/
-    /*width: 487px;
-    height: 542px;*/
     pointer-events: none;
-    border-radius: 6px /* 0.375rem */;
+    border-radius: 6px;
 }
 
 .image_main {
@@ -203,7 +199,6 @@
     width: 100%;
     min-height: 500px;
     max-height: 700px;
-    /*overflow: hidden;*/
     z-index: -10;
 }
 
@@ -255,7 +250,7 @@
     }
 
     .addCourse__block {
-        margin-top: -250px /* -10rem = -160px */;
+        margin-top: -250px;
         padding: 30px;
         overflow: hidden;
     }
@@ -266,7 +261,6 @@
 
     .addCourse__imageMobile {
         display: block;
-        /*height: 500px;*/
     }
 }
 
@@ -323,14 +317,14 @@
     }
 
     .addCourse__container {
-        margin-top: calc(100px * -1) /* -100px */;
-        margin-bottom: 0 /* 2rem = 32px */;
+        margin-top: calc(100px * -1);
+        margin-bottom: 0;
     }
 
     .directions__block {
-        margin-top: 24px; /* 1.5rem = 24px */
+        margin-top: 24px;
         flex-direction: column;
-        gap: 34px /* 1.5rem = 24px */;
+        gap: 34px;
     }
 
     .directions__item {
