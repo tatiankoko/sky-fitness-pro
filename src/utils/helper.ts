@@ -28,10 +28,11 @@ export function getValidReturnTo(
 }
 
 export const isInvalidToken = (error: unknown): boolean => {
-  return !!(
-    error &&
-    error instanceof AxiosError &&
-    error.response &&
-    error.response.status === 401
+  if (!(error instanceof AxiosError) || !error.response) return false;
+
+  const { status, data } = error.response;
+
+  return (
+    status === 401 || (status === 400 && data?.message === 'Невалидный токен')
   );
 };

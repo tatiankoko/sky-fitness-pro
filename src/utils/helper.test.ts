@@ -111,6 +111,27 @@ describe('isInvalidToken', () => {
     expect(isInvalidToken(axiosErrorWithStatus(401))).toBe(true);
   });
 
+  it('true для 400 с сообщением «Невалидный токен» (квирк /users/me)', () => {
+    const error = new AxiosError('error', 'ERR_BAD_REQUEST', undefined, undefined, {
+      status: 400,
+      data: { message: 'Невалидный токен' },
+    } as AxiosResponse);
+    expect(isInvalidToken(error)).toBe(true);
+  });
+
+  it('false для 400 с другим сообщением или полем error', () => {
+    const otherMessage = new AxiosError('error', 'ERR_BAD_REQUEST', undefined, undefined, {
+      status: 400,
+      data: { message: 'Другая ошибка' },
+    } as AxiosResponse);
+    const contentTypeError = new AxiosError('error', 'ERR_BAD_REQUEST', undefined, undefined, {
+      status: 400,
+      data: { error: 'Неверный content-type' },
+    } as AxiosResponse);
+    expect(isInvalidToken(otherMessage)).toBe(false);
+    expect(isInvalidToken(contentTypeError)).toBe(false);
+  });
+
   it('false для других статусов', () => {
     expect(isInvalidToken(axiosErrorWithStatus(403))).toBe(false);
     expect(isInvalidToken(axiosErrorWithStatus(500))).toBe(false);

@@ -1,6 +1,7 @@
 import axios, { AxiosError } from 'axios';
 import { setLogout } from '@/store/features/authSlice';
 import type { AppDispatch } from '@/store/store';
+import { isInvalidToken } from '@/utils/helper';
 
 const apiClient = axios.create();
 
@@ -14,10 +15,7 @@ export const setupApiInterceptors = (dispatch: AppDispatch) => {
   unauthorizedInterceptorId = apiClient.interceptors.response.use(
     (response) => response,
     (error: AxiosError) => {
-      if (
-        error.response?.status === 401 &&
-        error.config?.headers?.get('Authorization')
-      ) {
+      if (isInvalidToken(error) && error.config?.headers?.get('Authorization')) {
         dispatch(setLogout());
       }
 
