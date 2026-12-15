@@ -1,4 +1,4 @@
-import SignUpForm from '../../../components/signUpForm/SignUpForm';
+import { redirect } from 'next/navigation';
 import { getValidReturnTo } from '@/utils/helper';
 
 interface SignUpPageProps {
@@ -9,5 +9,5 @@ export default async function SignUpPage({ searchParams }: SignUpPageProps) {
   const { returnTo } = await searchParams;
   const validReturnTo = getValidReturnTo(returnTo);
 
-  return <SignUpForm returnTo={validReturnTo} />;
+  redirect(validReturnTo ?? '/main');
 }

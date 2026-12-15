@@ -1,4 +1,4 @@
-import SignInForm from '../../../components/signInForm/SignInForm';
+import { redirect } from 'next/navigation';
 import { getValidReturnTo } from '@/utils/helper';
 
 interface SignInPageProps {
@@ -10,5 +10,5 @@ export default async function SignInPage({ searchParams }: SignInPageProps) {
 
   const validReturnTo = getValidReturnTo(returnTo);
 
-  return <SignInForm returnTo={validReturnTo} />;
+  redirect(validReturnTo ?? '/main');
 }
