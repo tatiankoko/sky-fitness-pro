@@ -21,7 +21,7 @@
 
 - **Next.js 16** (App Router) + **React 19** + **TypeScript**
 - **Redux Toolkit** — состояние курсов, тренировок и авторизации
-- **CSS Modules** + **Tailwind CSS v4** — стилизация
+- **CSS Modules** — стилизация
 - **axios** — запросы к API
 - **react-player** — видео, **react-toastify** — уведомления, **react-loading-skeleton** — скелетоны, **react-tooltip** — подсказки
 - **Jest** + **ts-jest** + **Testing Library** — тесты

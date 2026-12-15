@@ -130,7 +130,6 @@
 .addCourse__container {
     position: relative;
     margin-top: 104px;
-    /*margin-top: calc(100px * -1);*/ /* -100px */
     margin-bottom: 48px /* 3rem = 48px */;
     width: 100%;
 }
@@ -295,7 +294,6 @@
         border-radius: 0 0 30px 30px;
     }
 
-    /* картинка сжимается вместе с блоком; !important перебивает инлайн-отступ course_4_full */
     .image__block img {
         width: 100%;
         height: auto;
@@ -337,7 +335,7 @@
 
     .directions__item {
         font-size: 18px;
-        line-height: var(--tw-leading, var(--text-2xl--line-height) /* calc(2 / 1.5) ≈ 1.333333 */);
+        line-height: 1.333333;
     }
 
     .addCourse__info {

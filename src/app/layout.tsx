@@ -20,7 +20,7 @@ export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <ReduxProvider>
       <html lang="en" className={`${roboto.variable}`}>
-        <body className="min-h-full flex flex-col">
+        <body>
           <div className="wrapper">
             <div className="container">
               <Header />
